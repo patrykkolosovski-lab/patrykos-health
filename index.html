@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PatrykOS Health</title>
+<style>:root{color-scheme:light;--ink:#112f37;--accent:#086655;--line:#cbd8d2;--paper:#f8f9f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header,footer,main{width:min(1040px,89%);margin:auto}
+header,footer,nav,.logo{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:27px 0;border-bottom:1px solid var(--line);font-size:15px}
+footer{border-top:1px solid var(--line);border-bottom:0;color:#465f60;margin-top:64px;padding-bottom:38px}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,a:focus-visible{color:#5238a2}
+a[aria-current]{text-decoration-thickness:2px;font-weight:650}
+.logo{color:var(--ink);font-size:19px;font-weight:700;gap:10px;text-decoration:none;letter-spacing:-.6px}
+.logo svg{width:36px;height:36px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;align-items:center;margin:72px 0}
+h1{font:normal clamp(48px,6.6vw,82px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:19px 0 24px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.03em;margin:32px 0 10px}
+p{margin:0 0 1em;color:#334f54}
+.tag{color:var(--accent);font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.intro{font-size:clamp(18px,2vw,21px);line-height:1.55}
+figure{margin:0;padding:26px 26px 16px;background:#113d40;color:#effbf5;border-radius:20px}
+figure svg{width:100%;display:block}
+figcaption{font-size:13px;color:#c0e1d8;text-align:center;padding:8px 0}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.columns section{border-top:1px solid var(--line);padding-top:20px}
+.columns h2{margin:10px 0}
+.columns p{font-size:16px}
+.note{padding:24px 28px;background:#e4efe8;margin-top:28px;border-radius:12px}
+.note h2{margin-top:0}
+.note p:last-child{margin:0}
+article{max-width:730px;margin:60px auto}
+article h1{font-size:clamp(44px,6vw,70px)}
+li{margin:9px 0;color:#334f54}
+ol,ul{padding-left:24px}
+code{font-size:.92em;overflow-wrap:anywhere}
+@media(max-width:760px){.hero,.columns{grid-template-columns:1fr;gap:24px}.hero,article{margin:40px 0}header,footer{gap:16px;padding:20px 0}nav{gap:17px}figure{max-width:450px}footer{margin-top:36px}}</style>
+</head>
+<body>
+<header>
+<a href="./" class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#115650"/><path d="M5 19h6l4-9 5 16 4-10 2 3h5" stroke="#adf5ce" stroke-width="2.3" stroke-linejoin="round" fill="none"/></svg>PatrykOS Health</a>
+<nav aria-label="Main"><a href="./" aria-current="page">Overview</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of service</a></nav>
+</header>
+<main>
+<div class="hero">
+<div><div class="tag">Weekly reports for macOS</div>
+<h1>PatrykOS Health</h1>
+<p class="intro">See how sleep, movement and heart rate changed over the week. Compare seven days of Fitbit readings with the previous week and your own four-week average.</p>
+<a href="privacy.html">How the app handles your data →</a></div>
+<figure>
+<svg viewBox="0 0 360 225" role="img" aria-label="Illustration of sleep duration over seven nights, with a dashed line for the prior four-week average">
+<text x="4" y="21" font-size="17" font-weight="600" fill="white">Time asleep</text>
+<text x="354" y="21" text-anchor="end" font-size="13" fill="#c0e1d8">7 nights</text>
+<path d="M2 57H358 M2 117H358 M2 177H358" stroke="#386061"/>
+<rect x="10" y="77" width="30" height="100" fill="#85dabc" rx="5"/><text x="25" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Mon</text>
+<rect x="60" y="103" width="30" height="74" fill="#85dabc" rx="5"/><text x="75" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Tue</text>
+<rect x="110" y="69" width="30" height="108" fill="#85dabc" rx="5"/><text x="125" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Wed</text>
+<rect x="160" y="89" width="30" height="88" fill="#85dabc" rx="5"/><text x="175" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Thu</text>
+<rect x="210" y="75" width="30" height="102" fill="#85dabc" rx="5"/><text x="225" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Fri</text>
+<rect x="260" y="51" width="30" height="126" fill="#f6d893" rx="5"/><text x="275" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Sat</text>
+<rect x="310" y="64" width="30" height="113" fill="#85dabc" rx="5"/><text x="325" y="201" text-anchor="middle" fill="#e1f4ec" font-size="13">Sun</text>
+<path d="M2 81H358" stroke="#133d40" stroke-width="3"/><path d="M2 81H358" stroke="white" stroke-width="1.5" stroke-dasharray="5 5"/>
+</svg><figcaption>Illustration only · Dashed line shows the prior 28 days</figcaption></figure>
+</div>
+<div class="columns">
+<section><div class="tag">01 · Connect</div><h2>Read-only access</h2><p>Sign in through Google from the Mac app. It reads activity, sleep and health measurements from supported wearables synced to Google Health. It cannot change your records.</p></section>
+<section><div class="tag">02 · Review</div><h2>Monday to Sunday</h2><p>The app builds a report on your Mac with daily charts, sleep timing, step counts, resting heart rate and heart rate variability. Gaps stay visible when readings are missing.</p></section>
+<section><div class="tag">03 · Explore</div><h2>Optional chat summaries</h2><p>When you enable the separate ChatGPT task, OpenAI processes the daily summaries to explain patterns and help you ask follow-up questions.</p></section>
+</div>
+<section class="note"><h2>About this project</h2><p>PatrykOS Health is an independent, single-user project for personal fitness tracking. This public site provides documentation only. It has no account sign-up, report upload or access to the private reports.</p></section>
+</main>
+<footer><span>PatrykOS Health · Personal macOS app</span><nav aria-label="Information"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/patrykkolosovski-lab/patrykos-health">Project on GitHub</a></nav></footer>
+</body></html>
