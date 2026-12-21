@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Privacy policy · PatrykOS Health</title>
+<style>:root{color-scheme:light;--ink:#112f37;--accent:#086655;--line:#cbd8d2;--paper:#f8f9f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header,footer,main{width:min(1040px,89%);margin:auto}
+header,footer,nav,.logo{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:27px 0;border-bottom:1px solid var(--line);font-size:15px}
+footer{border-top:1px solid var(--line);border-bottom:0;color:#465f60;margin-top:64px;padding-bottom:38px}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,a:focus-visible{color:#5238a2}
+a[aria-current]{text-decoration-thickness:2px;font-weight:650}
+.logo{color:var(--ink);font-size:19px;font-weight:700;gap:10px;text-decoration:none;letter-spacing:-.6px}
+.logo svg{width:36px;height:36px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;align-items:center;margin:72px 0}
+h1{font:normal clamp(48px,6.6vw,82px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:19px 0 24px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.03em;margin:32px 0 10px}
+p{margin:0 0 1em;color:#334f54}
+.tag{color:var(--accent);font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.intro{font-size:clamp(18px,2vw,21px);line-height:1.55}
+figure{margin:0;padding:26px 26px 16px;background:#113d40;color:#effbf5;border-radius:20px}
+figure svg{width:100%;display:block}
+figcaption{font-size:13px;color:#c0e1d8;text-align:center;padding:8px 0}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.columns section{border-top:1px solid var(--line);padding-top:20px}
+.columns h2{margin:10px 0}
+.columns p{font-size:16px}
+.note{padding:24px 28px;background:#e4efe8;margin-top:28px;border-radius:12px}
+.note h2{margin-top:0}
+.note p:last-child{margin:0}
+article{max-width:730px;margin:60px auto}
+article h1{font-size:clamp(44px,6vw,70px)}
+li{margin:9px 0;color:#334f54}
+ol,ul{padding-left:24px}
+code{font-size:.92em;overflow-wrap:anywhere}
+@media(max-width:760px){.hero,.columns{grid-template-columns:1fr;gap:24px}.hero,article{margin:40px 0}header,footer{gap:16px;padding:20px 0}nav{gap:17px}figure{max-width:450px}footer{margin-top:36px}}</style>
+</head>
+<body>
+<header>
+<a href="./" class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#115650"/><path d="M5 19h6l4-9 5 16 4-10 2 3h5" stroke="#adf5ce" stroke-width="2.3" stroke-linejoin="round" fill="none"/></svg>PatrykOS Health</a>
+<nav aria-label="Main"><a href="./">Overview</a>
+<a href="privacy.html" aria-current="page">Privacy policy</a>
+<a href="terms.html">Terms of service</a></nav>
+</header>
+<main>
+<article><div class="tag">PatrykOS Health · Effective 21 December 2026</div>
+<h1>Privacy policy</h1>
+<p class="intro">The Mac app uses Google Health data to create personal weekly reports. The separate ChatGPT task can use daily summaries to discuss those reports when you enable it.</p>
+<h2>What the Mac app reads</h2>
+<p>With your permission, the app checks that your Google account is linked to Google Health. It does not include Google account identifiers in reports. It requests read-only access to three categories of data from Google wearables such as Fitbit trackers and Pixel Watch.</p>
+<ul><li><strong>Activity and fitness.</strong> Steps, active minutes, workout durations and estimated energy expenditure show movement patterns.</li>
+<li><strong>Sleep.</strong> Main sleep times, minutes asleep and awake, and available sleep stages show timing and consistency.</li>
+<li><strong>Health measurements.</strong> Resting heart rate, heart rate variability, oxygen saturation and breathing rate support comparisons with prior weeks.</li></ul>
+<p>The app does not request GPS or write access. It processes the source records in memory to summarize the last completed week and the preceding 28 days.</p>
+<h2>Where information goes</h2>
+<p>The app connects to Google over HTTPS. Google handles sign-in and sends the requested data to the Mac. The app does not operate a central health database.</p>
+<p>If you enable the separate ChatGPT task, OpenAI processes daily values, report summaries and relevant sync status for the weekly analysis you requested. The task can also use exports you explicitly supply. Chat content and saved files are subject to your account settings and <a href="https://openai.com/policies/privacy-policy/">OpenAI’s privacy policy</a>. Pause the task to use local reports alone.</p>
+<p>This GitHub Pages site receives no wearable records from the app. It contains no analytics scripts, forms or login prompts. GitHub may process technical visit information, including IP addresses, under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+<h2>Storage and retention</h2>
+<p>The app keeps OAuth credentials in macOS Keychain. It writes the latest 35-day summary, sync status and dated HTML reports to your Mac with owner-only file permissions. Each successful refresh replaces the latest summary. Weekly reports remain until you delete them. The files are readable outside the app by your Mac account. Use encrypted storage and encrypted backups.</p>
+<h2>Disconnect and delete</h2>
+<ol><li>Run <strong>Disconnect Fitbit.command</strong> to remove the local sync job and its Keychain entry. Remove PatrykOS Health from <a href="https://myaccount.google.com/connections">Google account connections</a> to revoke the grant.</li>
+<li>Pause or delete the separate ChatGPT task. Remove any related conversations and saved files you want to delete from your account.</li>
+<li>Delete the folder <code>~/Library/Application Support/PatrykOS/Health</code>, the downloaded OAuth credentials and any remaining copies or backups you control.</li></ol>
+<p>Revoking access or closing an account does not erase existing local reports. Removing the app does not delete the original records held by Google.</p>
+<h2>Limited use</h2>
+<p>PatrykOS Health uses and transfers Google Health information in accordance with the <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>, including its Limited Use requirements. The project does not sell health data or use it for advertising, lending or profiling for third parties.</p>
+<h2>Contact</h2><p>For private questions, use the support address shown on the Google consent screen. Never post health records or credentials in a public GitHub issue.</p></article>
+</main>
+<footer><span>PatrykOS Health · Personal macOS app</span><nav aria-label="Information"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/patrykkolosovski-lab/patrykos-health">Project on GitHub</a></nav></footer>
+</body></html>
